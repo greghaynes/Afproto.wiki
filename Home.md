@@ -2,6 +2,12 @@ Welcome to the Afproto wiki!
 
 ## What is Afproto?
 
+Afproto is a very simple data framing protocol, optimized for 8-bit microcontrollers, that provides message integrity checking and delimiting.
+
 ## How can I use it?
 
 ## How does it work?
+
+Each packet is in the following format
+
+| Header Byte | Length (1 byte) | CRC (1 
