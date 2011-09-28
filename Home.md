@@ -10,4 +10,4 @@ Afproto is a very simple data framing protocol, optimized for 8-bit microcontrol
 
 Each packet is in the following format
 
-| Header Byte | Length (1 byte) | CRC (1 
+| Header Byte | Length (1 byte) | CRC (1 Byte) | Escaped Message (N bytes) | End Byte |
