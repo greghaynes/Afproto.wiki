@@ -6,7 +6,7 @@ Afproto is a very simple data framing protocol, optimized for 8-bit microcontrol
 
 ## How can I use it?
 
-There are language bindings for embedded C and python in the repository.
+There are protocol bindings for embedded C and python in the repository.
 
 ## How does it work?
 
