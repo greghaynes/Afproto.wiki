@@ -17,3 +17,5 @@ Each packet is in the following format
 For large messages there is a special case where length is set to 0x00.
 
 | Header Byte | 0x00 (1 byte) | Length (2 byte) | CRC (1 byte) | Escaped Message (N bytes) | End Byte |
+
+Message escaping is done using standard escape char syntax where header, end, and escape chars are escaped. See the source code for the escape, header, and footer definitions.
