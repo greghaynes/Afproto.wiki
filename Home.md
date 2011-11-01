@@ -12,8 +12,8 @@ There are protocol bindings for embedded C and python in the repository.
 
 Each packet is in the following format
 
-| Header Byte | Length (1 byte) | CRC (1 Byte) | Escaped Message (N bytes) | End Byte |
+| Header Byte | Length (1 byte) | CRC (1 byte) | Escaped Message (N bytes) | End Byte |
 
 For large messages there is a special case where length is set to 0x00.
 
-| 
+| Header Byte | 0x00 (1 byte) | Length (2 byte) | CRC (1 byte) | Escaped Message (N bytes) | End Byte |
